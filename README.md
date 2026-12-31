@@ -36,7 +36,7 @@ NAME       : Salman Fidinillah
 ROLE       : Informatics Student // Full-Stack & AI Developer
 LOCATION   : Surakarta, Central Java, Indonesia
 MISSION    : Building useful web, AI, and cybersecurity products
-STATUS     : Always learning. Always shipping.
+STATUS     : Seeking a Software Developer internship.
 ```
 
 - Building **Cyber Academy AI**, an AI-powered cybersecurity learning platform.
@@ -50,6 +50,8 @@ STATUS     : Always learning. Always shipping.
 
 | Project | Mission | System |
 |---|---|---|
+| [**Branch Academy**](https://branchacademy.web.id)<br>[Source](https://github.com/salmanfidinillah/branch-academy) | Teaches Git and GitHub in Indonesian. Learners practice commands in a browser simulator and see changes to staged files and the commit graph. | `React` `Vite` `Cloudflare Workers` `Firestore` |
+| [**TRACE**](https://www.tracee.web.id/)<br>[Source](https://github.com/salmanfidinillah/trace) | Uses synthetic email breach data to explain risk scores and suggest next steps. Checks passwords against Pwned Passwords. | `Next.js` `TypeScript` `Firebase` `Vitest` |
 | [**Cyber Academy AI**](https://siberaga.web.id) | AI-powered cybersecurity learning with courses, quizzes, simulations, progress tracking, and an AI Tutor. | `Next.js` `TypeScript` `FastAPI` `Firebase` `Vertex AI` `Cloud Run` |
 | [**Salman Builds**](https://salmanbuilds.web.id) | Personal portfolio and selected software projects. | `HTML` `CSS` `JavaScript` `Cloudflare` |
 | [**Invitalab**](https://invitation.avilab.my.id/) |Digital invitation experience with customizable templates and structured ordering flows. | `Web UI` `Responsive Design` `JavaScript` |
